@@ -1,0 +1,26 @@
+:root {
+  /* Neon Cyan (#00E5FF) -> Electric Violet (#A855F7) Dark Glass Palette */
+  --bg-canvas: #040610;
+  --surface-glass: rgba(11, 16, 36, 0.88);
+  --surface-well: #050814;
+  --neon-cyan: #00e5ff;
+  --neon-purple: #a855f7;
+  --neon-blue: #3b82f6;
+
+  /* Text (WCAG AA compliant high contrast on dark glass) */
+  --text-primary: #ffffff;
+  --text-secondary: #e2e8f0;
+  --text-muted: #94a3b8;
+
+  /* Clinical Status Colors (preserved high contrast) */
+  --status-confirmed: #15803d;
+  --status-likely: #1d4ed8;
+  --status-unverified: #475569;
+  --status-out: #b91c1c;
+  --status-limited-text: #92400e;
+
+  --radius-btn: 9999px;
+  --radius-card: 18px;
+  --shadow-studio: 0 20px 50px rgba(0, 0, 0, 0.78), 0 0 28px rgba(0, 229, 255, 0.12), inset 0 1px 0 rgba(255, 255, 255, 0.14);
+  --shadow-recessed: inset 0 2px 8px rgba(0, 0, 0, 0.85), 0 1px 0 rgba(0, 229, 255, 0.12);
+}

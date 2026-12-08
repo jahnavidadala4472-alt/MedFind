@@ -1,0 +1,121 @@
+@import "tailwindcss";
+@import "./styles/tokens.css";
+
+html {
+  font-size: 16px;
+}
+
+body {
+  font-family: 'Inter', 'Noto Sans Telugu', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  line-height: 1.5;
+  background-color: #040610;
+  background-image:
+    radial-gradient(circle at 86% 10%, rgba(0, 229, 255, 0.18) 0%, rgba(37, 99, 235, 0.08) 28%, transparent 54%),
+    radial-gradient(circle at 14% 88%, rgba(37, 99, 235, 0.22) 0%, rgba(168, 85, 247, 0.14) 32%, transparent 58%);
+  background-attachment: fixed;
+  color: var(--text-primary);
+}
+
+.mf-page-title {
+  font-size: 1.5rem;
+  line-height: 1.2;
+  font-weight: 800;
+  letter-spacing: -0.025em;
+  color: #ffffff;
+}
+@media (min-width: 640px) {
+  .mf-page-title {
+    font-size: 2rem;
+  }
+}
+
+.mf-gradient-text {
+  background: linear-gradient(90deg, #00e5ff 0%, #60a5fa 45%, #a855f7 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.mf-section-title {
+  font-size: 1.125rem;
+  line-height: 1.4;
+  font-weight: 700;
+  letter-spacing: -0.015em;
+  color: #ffffff;
+}
+
+.mf-card-title {
+  font-size: 1rem;
+  line-height: 1.45;
+  font-weight: 600;
+  color: #ffffff;
+}
+
+.mf-body {
+  font-size: 1rem;
+  line-height: 1.55;
+  color: #e2e8f0;
+}
+
+.mf-caption {
+  font-size: 0.8125rem;
+  line-height: 1.45;
+  color: #94a3b8;
+}
+
+/* Sample Frosted Dark Glass Card with Cyan-Violet Rim Glow */
+.medfind-card {
+  background: linear-gradient(160deg, rgba(13, 19, 42, 0.9) 0%, rgba(6, 9, 20, 0.95) 100%);
+  border: 1px solid rgba(56, 189, 248, 0.34);
+  border-radius: var(--radius-card);
+  box-shadow: var(--shadow-studio);
+  backdrop-filter: blur(16px);
+}
+
+/* Recessed Track / Input Well */
+.hud-well {
+  background: #050814;
+  border: 1px solid rgba(56, 189, 248, 0.28);
+  box-shadow: var(--shadow-recessed);
+}
+
+/* Outer Pill Track / Secondary Pill */
+.hud-pill-glow {
+  background: rgba(11, 16, 36, 0.9);
+  border: 1px solid rgba(96, 165, 250, 0.36);
+  box-shadow: 0 0 18px rgba(0, 229, 255, 0.1), inset 0 1px 0 rgba(255, 255, 255, 0.08);
+}
+
+/* Glowing Cyan -> Purple Active Fill (Sample Stop 0% #00E5FF -> 100% #A855F7) */
+.hud-pill-pink,
+.neon-fill-bar {
+  background: linear-gradient(90deg, #00e5ff 0%, #3b82f6 48%, #a855f7 100%);
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  box-shadow: 0 0 22px rgba(0, 229, 255, 0.38), 0 0 28px rgba(168, 85, 247, 0.32);
+}
+
+.hud-orb {
+  background: linear-gradient(135deg, #00e5ff 0%, #3b82f6 50%, #a855f7 100%);
+  border: 1px solid rgba(255, 255, 255, 0.45);
+  box-shadow: 0 0 16px rgba(0, 229, 255, 0.42);
+}
+
+*:focus-visible {
+  outline: 2px solid #00e5ff;
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+.leaflet-container {
+  font-family: 'Inter', 'Noto Sans Telugu', system-ui, sans-serif;
+  border-radius: 14px;
+  z-index: 1;
+}

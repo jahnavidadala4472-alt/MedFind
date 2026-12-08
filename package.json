@@ -1,0 +1,16 @@
+{
+  "name": "medfind-mvp",
+  "version": "1.0.0",
+  "private": true,
+  "description": "MedFind - Emergency Medicine Availability Finder MVP",
+  "scripts": {
+    "dev": "concurrently -n API,WEB -c teal,amber \"npm --prefix server run dev\" \"npm --prefix client run dev\"",
+    "seed": "npm --prefix server run seed",
+    "test": "npm --prefix server test",
+    "build": "npm --prefix server run build && npm --prefix client run build",
+    "start": "concurrently -n API,WEB -c teal,amber \"npm --prefix server run start\" \"npm --prefix client run preview\""
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}

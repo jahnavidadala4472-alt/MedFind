@@ -1,0 +1,18 @@
+# Dependencies & build artifacts
+node_modules/
+**/node_modules/
+client/dist/
+server/dist/
+*.tsbuildinfo
+
+# Local SQLite database & transient prescription uploads
+server/data/
+*.sqlite
+*.sqlite3
+
+# Environment & local logs
+.env
+.env.local
+*.log
+docs/before/
+docs/after/
